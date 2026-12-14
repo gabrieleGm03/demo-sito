@@ -1,0 +1,139 @@
+
+.cam{padding-block:26px 56px}
+.cam-su{gap:clamp(28px,4vw,56px);grid-template-columns:1.35fr 1fr}
+.cam-su figure{aspect-ratio:1.42}
+.cam-su .prezzo{font-size:19px;margin:12px 0 18px}
+.cam-su .prezzo b{font-size:38px}
+.dati,.dentro ul{display:grid;list-style:none;color:var(--oliva)}
+.dati{grid-template-columns:repeat(3,1fr);padding:17px 0;border-block:1px solid var(--sabbia);font-size:15px;text-align:center}
+.dati li+li{border-left:1px solid var(--sabbia)}
+.dati svg,.dentro svg{display:block;width:25px;height:25px;flex:none;stroke:currentColor;fill:none;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
+.dati svg{margin:0 auto 6px}
+.cam-su .ctas{gap:10px;margin:22px 0 10px}
+.cam-su .btn{justify-content:center;padding:14px 16px;flex:auto}
+.avviso{font-size:14px;color:#53584f}
+.cam-su .lead{font-size:18px;color:var(--antra)}
+.dentro{padding-bottom:64px}
+.dentro .wrap{grid-template-columns:1.15fr 1fr;gap:7%}
+.dentro ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px}
+.dentro li{display:flex;align-items:center;gap:12px;padding:18px 0}
+.dentro dl{margin-bottom:0}
+.dentro dl div{flex-wrap:wrap;gap:4px 14px}
+.dentro dd{margin-left:auto}
+.altre{padding:72px 0}
+@media(max-width:1000px){
+ .cam-su,.dentro .wrap{grid-template-columns:1fr;gap:28px}
+ .cam-su figure{aspect-ratio:3/2}
+ .cam{padding:18px 0 40px}
+ .dentro,.altre{padding-block:42px}
+ .dentro{padding-top:0}
+ .dentro ul{gap:0 10px}
+ .dentro li{font-size:15px;gap:8px}
+ .dati{font-size:14px}
+ .dati li{padding:0 3px}
+ .cam-su .btn{padding-inline:12px}
+}
+@media(max-width:520px){
+ .cam-su .ctas{display:grid;grid-template-columns:1fr}
+ .dentro li{align-items:flex-start;flex-direction:column}
+ .cam-su .lead{font-size:16px}
+ .dati{font-size:13px}
+}
+
+/* Scelta delle date e prenotazioni */
+.staybar{display:grid;grid-template-columns:1fr 1fr 1.15fr auto;background:white;border-radius:var(--r);overflow:hidden;box-shadow:0 16px 42px #23392d21}
+.booking .staybar button{grid-column:auto;text-align:left;background:white;color:var(--oliva);padding:19px 24px;border-right:1px solid var(--line);font-size:17px}
+.booking .staybar button:hover,.booking .staybar button:focus-visible{background:var(--avorio)}
+.staybar small{display:block;color:#575c53;font-size:14px;font-weight:500;margin-bottom:5px}
+.staybar .btn{border-radius:0;justify-content:center;gap:22px}
+.staybar .btn span,.invito .btn span{font-size:22px}
+.invito,.faq{padding:76px 0}
+.invito{background:white}
+#tavolo.invito{background:linear-gradient(100deg,#15291fee,#15291fb0 62%,#15291f85),url("https://static.wixstatic.com/media/beb0b1_7b85e6b6ded24c8096dc24f1031ce2ab.jpg") center 58%/cover;color:var(--avorio);padding-block:clamp(64px,9vw,136px)}
+#tavolo.invito .link{color:inherit;border-color:var(--sabbia)}
+#tavolo.invito .btn{color:var(--oliva);background:var(--avorio)}
+#tavolo.invito mark{display:inline-block;margin-top:12px}
+.invito .wrap{display:flex;justify-content:space-between;align-items:center;gap:22px;flex-wrap:wrap}
+.invito p{margin-top:12px}
+.faq .wrap{display:grid;grid-template-columns:2fr 3fr;gap:5%}
+.faq details{border-bottom:1px solid #263d3236}
+.faq summary{display:flex;align-items:center;justify-content:space-between;gap:15px;cursor:pointer;padding:18px 0;font-weight:600;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";font:400 27px var(--sans);color:var(--oliva)}
+.faq details[open] summary:after{content:"−"}
+.faq p{padding:0 18px 24px 0}
+.stanza .btn,.due .btn{padding-inline:19px}
+.cam-su figure{position:relative}
+.open-photos{position:absolute;z-index:3;bottom:15px;right:15px;border:1px solid #fff9;border-radius:5px;background:#1a2c25cf;color:white;cursor:pointer;font:600 14px var(--sans);padding:12px 16px}
+.hero .open-photos{bottom:auto;top:24px;right:max(24px,calc(50% - 612px))}
+.open-photos:hover{background:var(--oliva)}
+html:has(dialog[open]){overflow:hidden}
+dialog::backdrop{background:rgba(13,25,20,.56)}
+.drawer,.viewer{position:fixed;inset:0;margin:0 0 0 auto;max-height:none;max-width:none;height:100dvh;width:min(100%,520px);border:0;background:var(--avorio);color:var(--antra);overscroll-behavior:contain}
+.drawer [hidden]{display:none!important}
+.drawer button,.viewer button{cursor:pointer;color:inherit;background:transparent;font:600 16px var(--sans);border:0;min-height:42px}
+.drawer button:disabled{cursor:default;opacity:.38}
+.drawer button:focus-visible,.viewer button:focus-visible,.staybar button:focus-visible{outline:2px solid #ab643f;outline-offset:-3px}
+.dh,.calnav,.caption{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.dh{padding:12px 28px;border-bottom:1px solid #263d3226;font:600 26px var(--serif);position:sticky;top:0;background:inherit;z-index:3}
+.dh>button,.calnav button,.caption button{width:44px;font:400 30px/1 var(--sans)}
+.db{padding:24px 34px max(34px,env(safe-area-inset-bottom))}
+.drawer h2{font-size:clamp(34px,5vw,45px);margin-bottom:20px;outline:none}
+.drawer .hint,.drawer .scheda p,.drawer [role=status]{font-size:14px;line-height:1.55;color:#51594f;margin:10px 0}
+.drawer .hint:empty{display:none}
+.cal{background:white;border:1px solid #263d3226;border-radius:var(--r);padding:8px 12px 14px;margin:14px 0}
+.calnav strong{text-transform:capitalize;font:600 24px var(--serif)}
+.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));row-gap:2px;text-align:center}
+.days small{font-size:13px;font-weight:600;color:var(--muted);padding:7px 0}
+.days button{border-radius:4px;font-weight:500}
+.days button:disabled{text-decoration:line-through}
+.days .range,.counter button:hover,.days button:enabled:hover{background:#e8e9df;color:var(--oliva)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pair button{padding:10px 4px;border:1px solid #263d3255;border-radius:var(--r);font-size:15px}
+.drawer button[aria-pressed=true],.drawer .btn,.drawer .days button[aria-pressed=true]:hover{background:var(--oliva);color:var(--avorio)}
+.counter{display:grid;grid-template-columns:1fr 42px 44px 42px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line);font-size:16px}
+.counter button{font-size:22px;font-weight:400;border-radius:50%;border:1px solid #263d3266}
+.counter b{text-align:center}
+.pick{display:block;font-size:15px;margin-top:18px;font-weight:600}
+.pick select{display:block;background:white;padding:13px;border:1px solid #263d3255;color:var(--antra);font:500 16px var(--sans);width:100%;margin-top:6px;border-radius:var(--r)}
+#recap{font-weight:600;font-size:16px;margin:18px 0;color:var(--oliva)}
+.drawer .wide{width:100%;justify-content:center}
+.drawer .btn:enabled:hover{background:var(--oliva-2)}
+.real{margin-top:20px;border-top:1px solid var(--sabbia);padding-top:18px}
+.drawer .back{margin-top:14px}
+.viewer{background:#16241f;color:var(--avorio);width:100%;padding-bottom:env(safe-area-inset-bottom)}
+.viewer[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+.viewer .dh{border:0}
+.viewer .dh div{display:flex;gap:20px}
+.viewer [data-cat]{border-bottom:2px solid transparent;opacity:.75}
+.viewer [aria-pressed=true]{border-color:#e1d4c1;opacity:1}
+.viewer img{object-fit:contain;min-height:0}
+.caption{margin:auto;width:min(100%,880px);padding:16px;text-align:center}
+.caption p{font-size:15px}
+@media(prefers-reduced-motion:no-preference){
+ .drawer[open]{animation:enterDrawer .18s ease-out}
+ @keyframes enterDrawer{from{transform:translateX(42px);opacity:.5}}
+}
+@media(max-width:850px){
+ .staybar{grid-template-columns:1fr 1fr}
+ .booking .staybar button{padding:14px;font-size:15px;border-bottom:1px solid var(--line)}
+ .staybar .btn{gap:4px;padding:12px;font-size:14px;text-align:center}
+ .staybar .btn span{display:none}
+ .faq .wrap{grid-template-columns:1fr;gap:20px}
+ .faq,.invito{padding:48px 0}
+}
+@media(max-width:560px){
+ .hero .open-photos{top:14px;right:16px}
+ .open-photos{font-size:13px;padding:10px 12px}
+ .dh{padding:7px 16px}
+ .db{padding:18px 18px 36px}
+ .viewer .dh div{gap:12px}
+ .viewer [data-cat]{font-size:13px}
+ .cal{padding:6px 6px 10px}
+ .days button{min-height:39px;font-size:15px}
+ .pair button{font-size:14px}
+ .caption{padding:10px}
+ .detail .dati{grid-template-columns:.75fr 1.2fr 1fr}
+ .detail .dati li{overflow-wrap:anywhere}
+}
+
